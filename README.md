@@ -36,7 +36,7 @@
 
 ## Model Providers
 
-This template ships with [xAI](https://x.ai) `grok-2-1212` as the default chat model. However, with the [AI SDK](https://sdk.vercel.ai/docs), you can switch LLM providers to [OpenAI](https://openai.com), [Anthropic](https://anthropic.com), [Cohere](https://cohere.com/), and [many more](https://sdk.vercel.ai/providers/ai-sdk-providers) with just a few lines of code.
+This app uses [Anthropic](https://anthropic.com) Claude for chat (`ANTHROPIC_API_KEY`) and [xAI](https://x.ai) `grok-2-image` for image generation (`XAI_API_KEY`). Models are mapped in `lib/ai/providers.ts`. However, with the [AI SDK](https://sdk.vercel.ai/docs), you can switch LLM providers to [OpenAI](https://openai.com), [Anthropic](https://anthropic.com), [Cohere](https://cohere.com/), and [many more](https://sdk.vercel.ai/providers/ai-sdk-providers) with just a few lines of code.
 
 ## Deploy Your Own
 
@@ -87,7 +87,7 @@ pnpm dev
 ```
 
 `REDIS_URL` is optional — without it, resumable streams are disabled and everything else works.
-Add `XAI_API_KEY` to talk to a real model.
+Add `ANTHROPIC_API_KEY` to talk to a real chat model, and `XAI_API_KEY` for image generation.
 
 ### Running the tests
 
