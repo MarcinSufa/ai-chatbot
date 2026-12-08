@@ -87,7 +87,7 @@ pnpm dev
 ```
 
 `REDIS_URL` is optional — without it, resumable streams are disabled and everything else works.
-Add `XAI_API_KEY` to talk to a real model.
+Add `ANTHROPIC_API_KEY` to talk to a real chat model, and `XAI_API_KEY` for image generation.
 
 ### Running the tests
 
