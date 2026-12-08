@@ -55,7 +55,7 @@ export const myProvider = isTestEnvironment
     })
   : customProvider({
       languageModels: {
-        'chat-model': claude('claude-sonnet-5-5'),
+        'chat-model': claude('claude-haiku-5-5'),
         'chat-model-reasoning': claude(
           'claude-sonnet-5-5',
           defaultSettingsMiddleware({
@@ -69,7 +69,7 @@ export const myProvider = isTestEnvironment
           }),
         ),
         'title-model': claude('claude-haiku-5-5'),
-        'artifact-model': claude('claude-sonnet-5-5'),
+        'artifact-model': claude('claude-haiku-5-5'),
       },
       imageModels: {
         'small-model': xai.image('grok-2-image'),
